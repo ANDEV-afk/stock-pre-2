@@ -548,7 +548,7 @@ const Index = () => {
         </motion.div>
 
         {/* Footer */}
-        <DashboardFooter />
+        <DashboardFooter className="mt-8" />
       </GlobalAnimatedBackground>
 
       {/* Demo Contact Modal */}
