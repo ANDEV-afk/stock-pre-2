@@ -716,7 +716,7 @@ const Navigation = () => {
               whileTap={{ scale: 0.95 }}
               onClick={toggleMobileMenu}
               className={cn(
-                "2xl:hidden p-2 rounded-xl transition-colors",
+                "md:hidden p-2 rounded-xl transition-colors",
                 theme === "dark"
                   ? "text-white/80 hover:text-cyber-blue hover:bg-white/10"
                   : "text-gray-900 hover:text-cyber-blue hover:bg-gray-100",
