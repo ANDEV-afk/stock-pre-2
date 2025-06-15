@@ -159,10 +159,10 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="space-y-4"
+            className="space-y-3"
           >
             <h4 className="font-semibold text-white text-sm">Platform</h4>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {navigationLinks.map((link) => (
                 <motion.div key={link.label} whileHover={{ x: 4 }}>
                   <Link
