@@ -650,7 +650,7 @@ const Navigation = () => {
                     <Link to="/register">
                       <Button
                         size="sm"
-                        className="bg-gradient-to-r from-cyber-blue to-cyber-purple hover:from-cyber-blue-dark hover:to-cyber-purple-dark text-white shadow-cyber px-4 py-2 rounded-xl transition-all duration-300 relative group overflow-hidden"
+                        className="bg-gradient-to-r from-cyber-blue to-cyber-purple hover:from-cyber-blue-dark hover:to-cyber-purple-dark text-white shadow-cyber px-2.5 py-1.5 rounded-xl transition-all duration-300 relative group overflow-hidden"
                       >
                         <motion.div className="absolute inset-0 bg-gradient-to-r from-white/10 to-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                         <UserPlus className="h-4 w-4 mr-2 relative z-10" />
