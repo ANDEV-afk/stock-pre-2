@@ -335,7 +335,7 @@ const Navigation = () => {
                 <motion.button
                   onMouseEnter={() => setIsCompanyOpen(true)}
                   onMouseLeave={() => setIsCompanyOpen(false)}
-                  className="px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-1.5 text-white/80 hover:text-white hover:bg-white/10"
+                  className="px-2 py-1.5 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-1 text-white/80 hover:text-white hover:bg-white/10"
                 >
                   <Zap className="h-4 w-4" />
                   <span>Company</span>
