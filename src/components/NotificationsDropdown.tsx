@@ -136,6 +136,17 @@ const NotificationsDropdown = ({
         liveNotifications[Math.floor(Math.random() * liveNotifications.length)];
 
       setNotifications((prev) => [randomNotification, ...prev.slice(0, 9)]); // Keep only 10 notifications
+
+      // Play notification sound (if user has audio enabled)
+      try {
+        const audio = new Audio(
+          "data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmgfBSuJ1e/AciYFEHfJ8N2ZRwoTUqrg77BdGQg+ltryxnkpBDiM0fPTgjMGLXfH8N+SMQEQX7Xo6bJbGAc8ldby0H4wBSyEzfTTgysIFnPK7+OZSA0PWKzl7apbGAk7ltrs0IUxBSuB0fLPfCoGGX7M7+WXSgwSVKvh7KlaGgU9ltDuyIUwBiaB0fLPfzQHEHPK6d2YSg0QVKzh7atZGAo7mNLrz4ksZiEHNG7L7+OWRw0PVqzl7ahZGAo9ltDw0YsyBS2C0fLNfzQHGHvM7uSYTAwRUqzh7KhYGAk6mtLrz4kyBCeB0fHNfzYIDfJ8gzEV",
+        );
+        audio.volume = 0.3;
+        audio.play().catch(() => {}); // Ignore errors if audio fails
+      } catch (error) {
+        // Ignore audio errors
+      }
     };
 
     const interval = setInterval(addLiveNotification, 30000); // Add notification every 30 seconds
