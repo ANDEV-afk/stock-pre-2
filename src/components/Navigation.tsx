@@ -243,7 +243,7 @@ const Navigation = () => {
         <div className="max-w-7xl mx-auto px-1 sm:px-2 lg:px-3">
           <div className="flex items-center justify-between h-16">
             {/* Enhanced Logo */}
-            <Link to="/" className="flex items-center space-x-3 group">
+            <Link to="/" className="flex items-center space-x-3 group mr-6">
               <motion.div
                 style={{ scale: logoScale }}
                 whileHover={{
@@ -276,11 +276,10 @@ const Navigation = () => {
                 />
               </motion.div>
               <motion.span
-                className="text-xl font-bold bg-gradient-to-r from-white via-cyber-blue to-white bg-clip-text text-transparent"
+                className="text-xl font-bold text-white"
                 whileHover={{
-                  background:
-                    "linear-gradient(45deg, #007AFF, #5856D6, #34C759, #007AFF)",
-                  transition: { duration: 0.5 },
+                  scale: 1.05,
+                  transition: { duration: 0.3 },
                 }}
               >
                 Stock<span className="text-cyber-blue">Vision</span>
