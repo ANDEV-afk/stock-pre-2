@@ -590,7 +590,7 @@ const Navigation = () => {
                     <Button
                       size="sm"
                       onClick={() => window.location.reload()}
-                      className="bg-gradient-to-r from-cyber-blue to-cyber-purple hover:from-cyber-blue-dark hover:to-cyber-purple-dark text-white px-2 py-1 text-xs rounded-xl shadow-lg hover:shadow-cyber transition-all duration-300 relative group overflow-hidden"
+                      className="bg-gradient-to-r from-cyber-blue to-cyber-purple hover:from-cyber-blue-dark hover:to-cyber-purple-dark text-white p-1.5 text-xs rounded-xl shadow-lg hover:shadow-cyber transition-all duration-300 relative group overflow-hidden"
                     >
                       <motion.div className="absolute inset-0 bg-gradient-to-r from-white/10 to-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                       <motion.div
