@@ -240,16 +240,18 @@ const Navigation = () => {
                             {/* User Profile Link - Compact */}
                             <Link
                               to="/profile"
-                              className="flex items-center space-x-1 hover:bg-white/10 rounded-lg p-1.5 transition-colors"
+                              className="flex items-center space-x-1 hover:bg-white/10 rounded-lg p-1.5 transition-colors mr-2"
                             >
                               {user?.avatar ? (
-                                <img
-                                  src={user.avatar}
-                                  alt={`${user.firstName} ${user.lastName}`}
-                                  className="w-6 h-6 rounded-full object-cover border border-cyber-blue/30"
-                                />
+                                <div className="w-6 h-6 rounded-full overflow-hidden flex-shrink-0 border border-cyber-blue/30">
+                                  <img
+                                    src={user.avatar}
+                                    alt={`${user.firstName} ${user.lastName}`}
+                                    className="w-full h-full object-cover"
+                                  />
+                                </div>
                               ) : (
-                                <div className="w-6 h-6 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
+                                <div className="w-6 h-6 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center flex-shrink-0">
                                   <span className="text-white text-xs font-semibold">
                                     {user?.firstName?.charAt(0) || "D"}
                                     {user?.lastName?.charAt(0) || "U"}
@@ -257,15 +259,14 @@ const Navigation = () => {
                                 </div>
                               )}
                               <div className="text-right hidden xl:block">
-                                <div className="text-xs text-white font-medium">
+                                <div className="text-xs text-white font-medium whitespace-nowrap">
                                   {user?.firstName || "Demo"}
                                 </div>
-                                <div className="text-xs text-cyber-blue">
+                                <div className="text-xs text-cyber-blue whitespace-nowrap">
                                   Free
                                 </div>
                               </div>
                             </Link>
-
                             {/* Notifications - Compact */}
                             <NotificationsDropdown
                               isOpen={isNotificationsOpen}
