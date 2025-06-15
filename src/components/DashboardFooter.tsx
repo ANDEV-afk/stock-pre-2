@@ -243,16 +243,16 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
           </motion.div>
         </div>
 
-        <Separator className="my-8 bg-cyber-blue/20" />
+        <Separator className="my-6 bg-cyber-blue/20" />
 
         {/* Status Bar */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5 }}
-          className="mb-6"
+          className="mb-4"
         >
-          <Card className="p-4 bg-gradient-to-r from-cyber-green/10 to-cyber-blue/10 border border-cyber-green/20 backdrop-blur-sm">
+          <Card className="p-3 bg-gradient-to-r from-cyber-green/10 to-cyber-blue/10 border border-cyber-green/20 backdrop-blur-sm">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <div className="flex items-center space-x-4">
                 <div className="flex items-center space-x-2">
