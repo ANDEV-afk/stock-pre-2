@@ -339,7 +339,7 @@ const Navigation = () => {
             </div>
 
             {/* Auth Section */}
-            <div className="hidden xl:flex items-center space-x-3">
+            <div className="hidden 2xl:flex items-center space-x-3">
               {isAuthenticated ? (
                 <div className="flex items-center space-x-3">
                   {/* User Profile Link */}
