@@ -544,7 +544,7 @@ const Navigation = () => {
                           />
                         </div>
                       )}
-                      <div className="text-right hidden xl:block relative z-10">
+                      <div className="text-right hidden 3xl:block relative z-10">
                         <div className="text-xs text-white font-medium whitespace-nowrap">
                           {user?.firstName || "Demo"}
                         </div>
