@@ -492,9 +492,9 @@ const Navigation = () => {
             </div>
 
             {/* Enhanced Auth Section */}
-            <div className="hidden 2xl:flex items-center space-x-2">
+            <div className="hidden 2xl:flex items-center space-x-1">
               {isAuthenticated ? (
-                <div className="flex items-center space-x-2">
+                <div className="flex items-center space-x-1">
                   {/* Enhanced User Profile Link */}
                   <motion.div
                     whileHover={{ scale: 1.02 }}
