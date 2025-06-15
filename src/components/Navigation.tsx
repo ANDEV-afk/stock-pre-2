@@ -794,13 +794,15 @@ const Navigation = () => {
                   <div className="space-y-2">
                     <div className="flex items-center space-x-3 px-3">
                       {user?.avatar ? (
-                        <img
-                          src={user.avatar}
-                          alt={`${user.firstName} ${user.lastName}`}
-                          className="w-10 h-10 rounded-full object-cover border-2 border-cyber-blue/30"
-                        />
+                        <div className="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 border-2 border-cyber-blue/30">
+                          <img
+                            src={user.avatar}
+                            alt={`${user.firstName} ${user.lastName}`}
+                            className="w-full h-full object-cover"
+                          />
+                        </div>
                       ) : (
-                        <div className="w-10 h-10 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
+                        <div className="w-10 h-10 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center flex-shrink-0">
                           <span className="text-white font-semibold">
                             {user?.firstName?.charAt(0) || "D"}
                             {user?.lastName?.charAt(0) || "U"}
