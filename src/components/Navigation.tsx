@@ -338,6 +338,183 @@ const Navigation = () => {
               </div>
             </div>
 
+            {/* Compact Navigation for medium screens */}
+            <div className="hidden lg:flex 2xl:hidden items-center space-x-1 ml-4">
+              {/* Only essential nav items */}
+              {navItems.slice(0, 3).map((item) => {
+                if (item.authRequired && !isAuthenticated) return null;
+
+                const Icon = item.icon;
+                const isActive = location.pathname === item.href;
+
+                return (
+                  <Link key={item.href} to={item.href}>
+                    <div
+                      className={cn(
+                        "px-2 py-1.5 rounded-lg text-xs font-medium transition-all duration-200 flex items-center space-x-1",
+                        isActive
+                          ? "bg-cyber-blue text-white"
+                          : "text-white/80 hover:text-white hover:bg-white/10",
+                      )}
+                    >
+                      <Icon className="h-3 w-3" />
+                      <span className="hidden xl:inline">{item.label}</span>
+                    </div>
+                  </Link>
+                );
+              })}
+
+              {/* Products Dropdown */}
+              <div className="relative">
+                <motion.button
+                  onMouseEnter={() => setIsProductsOpen(true)}
+                  onMouseLeave={() => setIsProductsOpen(false)}
+                  className="px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-1.5 text-white/80 hover:text-white hover:bg-white/10"
+                >
+                  <Star className="h-4 w-4" />
+                  <span>Products</span>
+                  <ChevronDown className="h-3 w-3" />
+                </motion.button>
+
+                <AnimatePresence>
+                  {isProductsOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 10 }}
+                      onMouseEnter={() => setIsProductsOpen(true)}
+                      onMouseLeave={() => setIsProductsOpen(false)}
+                      className="absolute top-full left-0 mt-2 w-72 bg-gray-900/95 backdrop-blur-md border border-gray-700/30 rounded-xl shadow-2xl z-50"
+                    >
+                      <div className="p-2">
+                        {productItems.map((item) => {
+                          const Icon = item.icon;
+                          return (
+                            <Link key={item.href} to={item.href}>
+                              <motion.div
+                                whileHover={{ scale: 1.02, x: 4 }}
+                                className="flex items-start space-x-3 p-3 rounded-lg hover:bg-white/10 transition-all duration-200"
+                              >
+                                <Icon className="h-5 w-5 text-cyber-blue mt-0.5" />
+                                <div>
+                                  <div className="text-white font-medium">
+                                    {item.label}
+                                  </div>
+                                  <div className="text-white/60 text-sm">
+                                    {item.description}
+                                  </div>
+                                </div>
+                              </motion.div>
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Company Dropdown */}
+              <div className="relative">
+                <motion.button
+                  onMouseEnter={() => setIsCompanyOpen(true)}
+                  onMouseLeave={() => setIsCompanyOpen(false)}
+                  className="px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-1.5 text-white/80 hover:text-white hover:bg-white/10"
+                >
+                  <Zap className="h-4 w-4" />
+                  <span>Company</span>
+                  <ChevronDown className="h-3 w-3" />
+                </motion.button>
+
+                <AnimatePresence>
+                  {isCompanyOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 10 }}
+                      onMouseEnter={() => setIsCompanyOpen(true)}
+                      onMouseLeave={() => setIsCompanyOpen(false)}
+                      className="absolute top-full left-0 mt-2 w-72 bg-gray-900/95 backdrop-blur-md border border-gray-700/30 rounded-xl shadow-2xl z-50"
+                    >
+                      <div className="p-2">
+                        {companyItems.map((item) => {
+                          const Icon = item.icon;
+                          return (
+                            <Link key={item.href} to={item.href}>
+                              <motion.div
+                                whileHover={{ scale: 1.02, x: 4 }}
+                                className="flex items-start space-x-3 p-3 rounded-lg hover:bg-white/10 transition-all duration-200"
+                              >
+                                <Icon className="h-5 w-5 text-cyber-blue mt-0.5" />
+                                <div>
+                                  <div className="text-white font-medium">
+                                    {item.label}
+                                  </div>
+                                  <div className="text-white/60 text-sm">
+                                    {item.description}
+                                  </div>
+                                </div>
+                              </motion.div>
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Resources Dropdown */}
+              <div className="relative">
+                <motion.button
+                  onMouseEnter={() => setIsResourcesOpen(true)}
+                  onMouseLeave={() => setIsResourcesOpen(false)}
+                  className="px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-1.5 text-white/80 hover:text-white hover:bg-white/10"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  <span>Resources</span>
+                  <ChevronDown className="h-3 w-3" />
+                </motion.button>
+
+                <AnimatePresence>
+                  {isResourcesOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 10 }}
+                      onMouseEnter={() => setIsResourcesOpen(true)}
+                      onMouseLeave={() => setIsResourcesOpen(false)}
+                      className="absolute top-full left-0 mt-2 w-72 bg-gray-900/95 backdrop-blur-md border border-gray-700/30 rounded-xl shadow-2xl z-50"
+                    >
+                      <div className="p-2">
+                        {resourceItems.map((item) => {
+                          const Icon = item.icon;
+                          return (
+                            <Link key={item.href} to={item.href}>
+                              <motion.div
+                                whileHover={{ scale: 1.02, x: 4 }}
+                                className="flex items-start space-x-3 p-3 rounded-lg hover:bg-white/10 transition-all duration-200"
+                              >
+                                <Icon className="h-5 w-5 text-cyber-blue mt-0.5" />
+                                <div>
+                                  <div className="text-white font-medium">
+                                    {item.label}
+                                  </div>
+                                  <div className="text-white/60 text-sm">
+                                    {item.description}
+                                  </div>
+                                </div>
+                              </motion.div>
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            </div>
+
             {/* Auth Section */}
             <div className="hidden 2xl:flex items-center space-x-3">
               {isAuthenticated ? (
