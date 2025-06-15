@@ -546,6 +546,9 @@ const Index = () => {
             </Button>
           </motion.div>
         </motion.div>
+
+        {/* Footer */}
+        <DashboardFooter />
       </GlobalAnimatedBackground>
 
       {/* Demo Contact Modal */}
