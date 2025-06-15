@@ -213,10 +213,10 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="space-y-4"
+            className="space-y-3"
           >
             <h4 className="font-semibold text-white text-sm">Support</h4>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {supportLinks.map((link) => {
                 const Icon = link.icon;
                 return (
