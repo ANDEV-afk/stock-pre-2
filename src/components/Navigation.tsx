@@ -617,7 +617,7 @@ const Navigation = () => {
                       onClick={handleLogout}
                       variant="ghost"
                       size="sm"
-                      className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 p-2 rounded-xl transition-all duration-300 relative group"
+                      className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 p-1.5 rounded-xl transition-all duration-300 relative group"
                     >
                       <motion.div className="absolute inset-0 bg-cyber-red/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                       <LogOut className="h-4 w-4 relative z-10" />
