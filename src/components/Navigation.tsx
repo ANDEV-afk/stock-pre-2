@@ -339,9 +339,9 @@ const Navigation = () => {
             </div>
 
             {/* Auth Section */}
-            <div className="hidden lg:flex items-center space-x-1">
+            <div className="hidden lg:flex items-center space-x-3">
               {isAuthenticated ? (
-                <div className="flex items-center space-x-2">
+                <div className="flex items-center space-x-3">
                   {/* User Profile Link */}
                   <Link
                     to="/profile"
@@ -383,7 +383,7 @@ const Navigation = () => {
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="text-white/80 hover:text-white hover:bg-white/10 p-2"
+                      className="text-white/80 hover:text-white hover:bg-white/10 px-2 py-1"
                     >
                       <SettingsIcon className="h-4 w-4" />
                     </Button>
@@ -393,7 +393,7 @@ const Navigation = () => {
                   <Button
                     size="sm"
                     onClick={() => window.location.reload()}
-                    className="bg-cyber-blue hover:bg-cyber-blue-dark text-white px-3 py-1.5 text-xs"
+                    className="bg-cyber-blue hover:bg-cyber-blue-dark text-white px-3 py-1 text-xs"
                   >
                     <RefreshCw className="h-3 w-3 mr-1" />
                     Refresh Data
@@ -404,7 +404,7 @@ const Navigation = () => {
                     onClick={handleLogout}
                     variant="ghost"
                     size="sm"
-                    className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 p-2"
+                    className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 px-2 py-1"
                   >
                     <LogOut className="h-4 w-4" />
                   </Button>
