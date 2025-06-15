@@ -574,7 +574,7 @@ const Navigation = () => {
                       <Button
                         variant="ghost"
                         size="sm"
-                        className="text-white/80 hover:text-white hover:bg-white/10 p-2 rounded-xl relative group"
+                        className="text-white/80 hover:text-white hover:bg-white/10 p-1.5 rounded-xl relative group"
                       >
                         <motion.div className="absolute inset-0 bg-gradient-to-r from-cyber-blue/10 to-cyber-purple/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                         <SettingsIcon className="h-4 w-4 relative z-10" />
