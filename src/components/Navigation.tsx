@@ -569,6 +569,7 @@ const Navigation = () => {
                   <motion.div
                     whileHover={{ scale: 1.1, rotate: 90 }}
                     whileTap={{ scale: 0.9 }}
+                    className="ml-2"
                   >
                     <Link to="/settings">
                       <Button
