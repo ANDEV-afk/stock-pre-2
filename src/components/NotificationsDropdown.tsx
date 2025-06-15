@@ -282,12 +282,19 @@ const NotificationsDropdown = ({
                 </div>
               ) : (
                 <div className="space-y-1 p-2">
-                  {notifications.map((notification) => (
+                  {notifications.map((notification, index) => (
                     <motion.div
                       key={notification.id}
-                      initial={{ opacity: 0, x: -20 }}
-                      animate={{ opacity: 1, x: 0 }}
+                      initial={{ opacity: 0, x: -20, scale: 0.95 }}
+                      animate={{ opacity: 1, x: 0, scale: 1 }}
                       whileHover={{ scale: 1.01 }}
+                      transition={{
+                        duration: 0.3,
+                        delay: index * 0.05,
+                        type: "spring",
+                        stiffness: 500,
+                        damping: 30,
+                      }}
                       className={cn(
                         "p-3 rounded-lg border transition-all duration-200 cursor-pointer group relative",
                         notification.isRead
