@@ -663,7 +663,7 @@ const Navigation = () => {
                   <Button
                     size="sm"
                     onClick={() => window.location.reload()}
-                    className="bg-cyber-blue hover:bg-cyber-blue-dark text-white px-3 py-1 text-xs"
+                    className="bg-cyber-blue hover:bg-cyber-blue-dark text-white px-2 py-1 text-xs"
                   >
                     <RefreshCw className="h-3 w-3 mr-1" />
                     Refresh Data
