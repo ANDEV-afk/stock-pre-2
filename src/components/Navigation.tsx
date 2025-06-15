@@ -470,7 +470,7 @@ const Navigation = () => {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             className={cn(
-              "lg:hidden fixed top-16 left-0 right-0 z-40 backdrop-blur-md border-b",
+              "xl:hidden fixed top-16 left-0 right-0 z-40 backdrop-blur-md border-b",
               theme === "dark"
                 ? "bg-cyber-black/95 border-cyber-blue/20"
                 : "bg-white/95 border-gray-200/50",
