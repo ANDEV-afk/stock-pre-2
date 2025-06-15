@@ -615,27 +615,31 @@ const Navigation = () => {
                   {/* User Profile Link */}
                   <Link
                     to="/profile"
-                    className="flex items-center space-x-2 hover:bg-white/10 rounded-lg p-2 transition-colors"
+                    className="flex items-center space-x-2 hover:bg-white/10 rounded-lg p-2 transition-colors mr-3"
                   >
                     {user?.avatar ? (
-                      <img
-                        src={user.avatar}
-                        alt={`${user.firstName} ${user.lastName}`}
-                        className="w-8 h-8 rounded-full object-cover border-2 border-cyber-blue/30"
-                      />
+                      <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0 border-2 border-cyber-blue/30">
+                        <img
+                          src={user.avatar}
+                          alt={`${user.firstName} ${user.lastName}`}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
                     ) : (
-                      <div className="w-8 h-8 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
+                      <div className="w-8 h-8 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center flex-shrink-0">
                         <span className="text-white text-sm font-semibold">
                           {user?.firstName?.charAt(0) || "D"}
                           {user?.lastName?.charAt(0) || "U"}
                         </span>
                       </div>
                     )}
-                    <div className="text-right">
-                      <div className="text-xs text-white font-medium">
+                    <div className="text-right hidden xl:block">
+                      <div className="text-xs text-white font-medium whitespace-nowrap">
                         {user?.firstName || "Demo"}
                       </div>
-                      <div className="text-xs text-cyber-blue">Free</div>
+                      <div className="text-xs text-cyber-blue whitespace-nowrap">
+                        Free
+                      </div>
                     </div>
                   </Link>
 
