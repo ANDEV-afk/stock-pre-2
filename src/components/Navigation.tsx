@@ -509,7 +509,7 @@ const Navigation = () => {
 
                       {user?.avatar ? (
                         <div className="relative">
-                          <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0 border-2 border-cyber-blue/30 relative z-10">
+                          <div className="w-7 h-7 rounded-full overflow-hidden flex-shrink-0 border border-cyber-blue/30 relative z-10">
                             <img
                               src={user.avatar}
                               alt={`${user.firstName} ${user.lastName}`}
@@ -518,7 +518,7 @@ const Navigation = () => {
                           </div>
                           {/* Online indicator */}
                           <motion.div
-                            className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-cyber-green rounded-full border-2 border-gray-900"
+                            className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-cyber-green rounded-full border border-gray-900"
                             animate={{
                               scale: [1, 1.2, 1],
                               opacity: [0.8, 1, 0.8],
