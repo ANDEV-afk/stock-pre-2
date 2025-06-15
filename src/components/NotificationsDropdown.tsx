@@ -99,6 +99,50 @@ const NotificationsDropdown = ({
     },
   ]);
 
+  // Add live notifications every 30 seconds
+  useEffect(() => {
+    const addLiveNotification = () => {
+      const liveNotifications = [
+        {
+          id: `live_${Date.now()}`,
+          type: "price_alert" as const,
+          title: "Price Alert Triggered",
+          message: `MSFT reached your target price of $${(Math.random() * 50 + 300).toFixed(2)}`,
+          timestamp: new Date(),
+          isRead: false,
+          priority: "high" as const,
+        },
+        {
+          id: `live_${Date.now()}`,
+          type: "trade" as const,
+          title: "Order Executed",
+          message: `Your ${Math.random() > 0.5 ? "buy" : "sell"} order has been executed`,
+          timestamp: new Date(),
+          isRead: false,
+          priority: "medium" as const,
+        },
+        {
+          id: `live_${Date.now()}`,
+          type: "news" as const,
+          title: "Market Update",
+          message: "Major market movement detected in tech sector",
+          timestamp: new Date(),
+          isRead: false,
+          priority: "low" as const,
+        },
+      ];
+
+      const randomNotification =
+        liveNotifications[Math.floor(Math.random() * liveNotifications.length)];
+
+      setNotifications((prev) => [randomNotification, ...prev.slice(0, 9)]); // Keep only 10 notifications
+    };
+
+    const interval = setInterval(addLiveNotification, 30000); // Add notification every 30 seconds
+
+    return () => clearInterval(interval);
+  }, []);
+
   // Close dropdown when clicking outside
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
