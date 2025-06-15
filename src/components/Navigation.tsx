@@ -502,7 +502,7 @@ const Navigation = () => {
                   >
                     <Link
                       to="/profile"
-                      className="flex items-center space-x-3 hover:bg-white/5 rounded-xl p-2 transition-all duration-300 mr-3 group relative"
+                      className="flex items-center space-x-2 hover:bg-white/5 rounded-xl p-2 transition-all duration-300 mr-1 group relative"
                     >
                       {/* Glow effect */}
                       <motion.div className="absolute inset-0 bg-gradient-to-r from-cyber-blue/10 to-cyber-purple/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
