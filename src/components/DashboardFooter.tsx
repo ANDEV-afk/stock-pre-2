@@ -286,7 +286,7 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
         </motion.div>
 
         {/* Bottom Section */}
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           {/* Social Links */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
