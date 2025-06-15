@@ -147,7 +147,7 @@ const Navigation = () => {
         animate={{ y: 0 }}
         className="fixed top-0 left-0 right-0 z-50 bg-gray-900/95 backdrop-blur-md border-b border-gray-700/30 shadow-2xl"
       >
-        <div className="max-w-7xl mx-auto px-1 sm:px-2 lg:px-4">
+        <div className="max-w-7xl mx-auto px-0 sm:px-1 lg:px-2">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link to="/" className="flex items-center space-x-2">
