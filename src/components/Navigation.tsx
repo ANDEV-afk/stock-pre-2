@@ -528,14 +528,14 @@ const Navigation = () => {
                         </div>
                       ) : (
                         <div className="relative">
-                          <div className="w-8 h-8 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center flex-shrink-0 relative z-10">
-                            <span className="text-white text-sm font-semibold">
+                          <div className="w-7 h-7 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center flex-shrink-0 relative z-10">
+                            <span className="text-white text-xs font-semibold">
                               {user?.firstName?.charAt(0) || "D"}
                               {user?.lastName?.charAt(0) || "U"}
                             </span>
                           </div>
                           <motion.div
-                            className="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-cyber-green rounded-full border-2 border-gray-900"
+                            className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 bg-cyber-green rounded-full border border-gray-900"
                             animate={{
                               scale: [1, 1.2, 1],
                               opacity: [0.8, 1, 0.8],
