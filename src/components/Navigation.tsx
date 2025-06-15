@@ -432,7 +432,7 @@ const Navigation = () => {
             </div>
 
             {/* Compact Navigation for medium screens */}
-            <div className="hidden md:flex 2xl:hidden items-center space-x-1 ml-2">
+            <div className="hidden md:flex 2xl:hidden items-center space-x-1 ml-1">
               {/* Only essential nav items */}
               {navItems.slice(0, 3).map((item) => {
                 if (item.authRequired && !isAuthenticated) return null;
