@@ -339,22 +339,32 @@ const Navigation = () => {
             </div>
 
             {/* Auth Section */}
-            <div className="hidden lg:flex items-center space-x-3">
+            <div className="hidden lg:flex items-center space-x-2">
               {isAuthenticated ? (
-                <div className="flex items-center space-x-3">
+                <div className="flex items-center space-x-2">
                   {/* User Profile Link */}
                   <Link
                     to="/profile"
                     className="flex items-center space-x-2 hover:bg-white/10 rounded-lg p-2 transition-colors"
                   >
-                    <div className="w-8 h-8 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
-                      <span className="text-white text-sm font-semibold">
-                        {user?.firstName?.charAt(0) || "D"}
-                        {user?.lastName?.charAt(0) || "U"}
-                      </span>
-                    </div>
+                    {user?.avatar ? (
+                      <img
+                        src={user.avatar}
+                        alt={`${user.firstName} ${user.lastName}`}
+                        className="w-8 h-8 rounded-full object-cover border-2 border-cyber-blue/30"
+                      />
+                    ) : (
+                      <div className="w-8 h-8 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
+                        <span className="text-white text-sm font-semibold">
+                          {user?.firstName?.charAt(0) || "D"}
+                          {user?.lastName?.charAt(0) || "U"}
+                        </span>
+                      </div>
+                    )}
                     <div className="text-right">
-                      <div className="text-xs text-white font-medium">demo</div>
+                      <div className="text-xs text-white font-medium">
+                        {user?.firstName || "Demo"}
+                      </div>
                       <div className="text-xs text-cyber-blue">Free</div>
                     </div>
                   </Link>
@@ -373,7 +383,7 @@ const Navigation = () => {
                     <Button
                       variant="ghost"
                       size="sm"
-                      className="text-white/80 hover:text-white hover:bg-white/10 px-2 py-1"
+                      className="text-white/80 hover:text-white hover:bg-white/10 p-2"
                     >
                       <SettingsIcon className="h-4 w-4" />
                     </Button>
@@ -383,7 +393,7 @@ const Navigation = () => {
                   <Button
                     size="sm"
                     onClick={() => window.location.reload()}
-                    className="bg-cyber-blue hover:bg-cyber-blue-dark text-white px-3 py-1 text-xs"
+                    className="bg-cyber-blue hover:bg-cyber-blue-dark text-white px-3 py-1.5 text-xs"
                   >
                     <RefreshCw className="h-3 w-3 mr-1" />
                     Refresh Data
@@ -394,7 +404,7 @@ const Navigation = () => {
                     onClick={handleLogout}
                     variant="ghost"
                     size="sm"
-                    className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 px-2 py-1"
+                    className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 p-2"
                   >
                     <LogOut className="h-4 w-4" />
                   </Button>
