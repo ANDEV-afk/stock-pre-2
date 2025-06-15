@@ -74,9 +74,9 @@ const Profile = () => {
   // Simulated user profile data (in real app, this would come from API)
   const [profileData, setProfileData] = useState({
     // Personal Information
-    firstName: user?.firstName || "John",
-    lastName: user?.lastName || "Doe",
-    email: user?.email || "john.doe@email.com",
+    firstName: user?.firstName || "Demo",
+    lastName: user?.lastName || "User",
+    email: user?.email || "demo@stockvision.com",
     phone: "+1 (555) 123-4567",
     dateOfBirth: "1990-01-15",
     address: "123 Trading Street, Finance City, NY 10001",
