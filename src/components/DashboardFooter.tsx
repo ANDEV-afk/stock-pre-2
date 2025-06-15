@@ -295,7 +295,7 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
             className="flex items-center space-x-4"
           >
             <span className="text-sm text-white/60">Connect with us:</span>
-            <div className="flex space-x-3">
+            <div className="flex space-x-2">
               {socialLinks.map((social) => (
                 <motion.a
                   key={social.label}
@@ -304,10 +304,10 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.95 }}
-                  className="p-2 rounded-lg bg-white/5 hover:bg-cyber-blue/20 border border-white/10 hover:border-cyber-blue/30 transition-all duration-200"
+                  className="p-1.5 rounded-lg bg-white/5 hover:bg-cyber-blue/20 border border-white/10 hover:border-cyber-blue/30 transition-all duration-200"
                   title={social.label}
                 >
-                  <social.icon className="h-4 w-4 text-white/60 hover:text-cyber-blue transition-colors" />
+                  <social.icon className="h-3.5 w-3.5 text-white/60 hover:text-cyber-blue transition-colors" />
                 </motion.a>
               ))}
             </div>
