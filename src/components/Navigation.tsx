@@ -163,7 +163,7 @@ const Navigation = () => {
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden xl:flex items-center space-x-2 ml-6">
+            <div className="hidden 2xl:flex items-center space-x-2 ml-6">
               {navItems.map((item) => {
                 if (item.authRequired && !isAuthenticated) return null;
 
