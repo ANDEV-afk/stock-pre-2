@@ -107,7 +107,7 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.1 }}
-            className="lg:col-span-2 space-y-6"
+            className="lg:col-span-1 space-y-4"
           >
             <div className="space-y-4">
               <div className="flex items-center space-x-3">
