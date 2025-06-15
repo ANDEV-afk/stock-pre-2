@@ -232,6 +232,99 @@ const Navigation = () => {
                           );
                         })}
                       </div>
+
+                      {/* Compact Auth Section for medium screens */}
+                      <div className="hidden lg:flex 2xl:hidden items-center space-x-1">
+                        {isAuthenticated ? (
+                          <div className="flex items-center space-x-1">
+                            {/* User Profile Link - Compact */}
+                            <Link
+                              to="/profile"
+                              className="flex items-center space-x-1 hover:bg-white/10 rounded-lg p-1.5 transition-colors"
+                            >
+                              {user?.avatar ? (
+                                <img
+                                  src={user.avatar}
+                                  alt={`${user.firstName} ${user.lastName}`}
+                                  className="w-6 h-6 rounded-full object-cover border border-cyber-blue/30"
+                                />
+                              ) : (
+                                <div className="w-6 h-6 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
+                                  <span className="text-white text-xs font-semibold">
+                                    {user?.firstName?.charAt(0) || "D"}
+                                    {user?.lastName?.charAt(0) || "U"}
+                                  </span>
+                                </div>
+                              )}
+                              <div className="text-right hidden xl:block">
+                                <div className="text-xs text-white font-medium">
+                                  {user?.firstName || "Demo"}
+                                </div>
+                                <div className="text-xs text-cyber-blue">
+                                  Free
+                                </div>
+                              </div>
+                            </Link>
+
+                            {/* Notifications - Compact */}
+                            <NotificationsDropdown
+                              isOpen={isNotificationsOpen}
+                              onClose={() => setIsNotificationsOpen(false)}
+                              onToggle={() =>
+                                setIsNotificationsOpen(!isNotificationsOpen)
+                              }
+                            />
+
+                            {/* Settings - Compact */}
+                            <Link to="/settings">
+                              <Button
+                                variant="ghost"
+                                size="sm"
+                                className="text-white/80 hover:text-white hover:bg-white/10 p-1.5"
+                              >
+                                <SettingsIcon className="h-3 w-3" />
+                              </Button>
+                            </Link>
+
+                            {/* Logout - Compact */}
+                            <Button
+                              onClick={handleLogout}
+                              variant="ghost"
+                              size="sm"
+                              className="text-white/70 hover:text-cyber-red hover:bg-cyber-red/10 p-1.5"
+                            >
+                              <LogOut className="h-3 w-3" />
+                            </Button>
+                          </div>
+                        ) : (
+                          <>
+                            <Link to="/login">
+                              <Button
+                                variant="ghost"
+                                size="sm"
+                                className="text-white/80 hover:text-cyber-blue hover:bg-cyber-blue/10 px-2 py-1 text-xs"
+                              >
+                                <LogIn className="h-3 w-3 mr-1" />
+                                <span className="hidden xl:inline">
+                                  Sign In
+                                </span>
+                              </Button>
+                            </Link>
+
+                            <Link to="/register">
+                              <Button
+                                size="sm"
+                                className="bg-gradient-to-r from-cyber-blue to-cyber-purple hover:from-cyber-blue-dark hover:to-cyber-purple-dark text-white shadow-cyber px-2 py-1 text-xs"
+                              >
+                                <UserPlus className="h-3 w-3 mr-1" />
+                                <span className="hidden xl:inline">
+                                  Get Started
+                                </span>
+                              </Button>
+                            </Link>
+                          </>
+                        )}
+                      </div>
                     </motion.div>
                   )}
                 </AnimatePresence>
