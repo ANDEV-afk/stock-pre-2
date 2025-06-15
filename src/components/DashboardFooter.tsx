@@ -109,28 +109,27 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
             transition={{ delay: 0.1 }}
             className="lg:col-span-1 space-y-4"
           >
-            <div className="space-y-4">
-              <div className="flex items-center space-x-3">
+            <div className="space-y-3">
+              <div className="flex items-center space-x-2">
                 <div className="relative">
-                  <div className="w-10 h-10 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-xl flex items-center justify-center">
-                    <TrendingUp className="h-6 w-6 text-white" />
+                  <div className="w-8 h-8 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-lg flex items-center justify-center">
+                    <TrendingUp className="h-4 w-4 text-white" />
                   </div>
-                  <div className="absolute -top-1 -right-1 w-4 h-4 bg-cyber-green rounded-full animate-pulse" />
+                  <div className="absolute -top-0.5 -right-0.5 w-3 h-3 bg-cyber-green rounded-full animate-pulse" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold bg-gradient-to-r from-cyber-blue via-white to-cyber-purple bg-clip-text text-transparent">
-                    Stock Vision
+                  <h3 className="text-lg font-bold text-white">
+                    Stock<span className="text-cyber-blue">Vision</span>
                   </h3>
                   <p className="text-xs text-cyber-blue/60">
-                    Professional Trading Platform
+                    AI Trading Platform
                   </p>
                 </div>
               </div>
 
-              <p className="text-sm text-white/70 leading-relaxed max-w-md">
-                Advanced trading platform powered by AI and real-time market
-                data. Experience institutional-grade analytics with an intuitive
-                interface designed for both beginners and professionals.
+              <p className="text-sm text-white/70 leading-relaxed">
+                Advanced AI-powered trading platform with real-time analytics
+                for modern investors.
               </p>
 
               <div className="flex flex-wrap gap-2">
