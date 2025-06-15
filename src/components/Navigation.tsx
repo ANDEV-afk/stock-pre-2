@@ -234,9 +234,9 @@ const Navigation = () => {
                       </div>
 
                       {/* Compact Auth Section for medium screens */}
-                      <div className="hidden md:flex 2xl:hidden items-center space-x-1">
+                      <div className="hidden md:flex 2xl:hidden items-center space-x-3">
                         {isAuthenticated ? (
-                          <div className="flex items-center space-x-1">
+                          <div className="flex items-center space-x-3">
                             {/* User Profile Link - Compact */}
                             <Link
                               to="/profile"
