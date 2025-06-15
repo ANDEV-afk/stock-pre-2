@@ -385,7 +385,7 @@ const Navigation = () => {
                     whileTap={{ scale: 0.95 }}
                     onMouseEnter={() => dropdown.setter(true)}
                     onMouseLeave={() => dropdown.setter(false)}
-                    className="px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-300 flex items-center space-x-2 text-white/80 hover:text-white hover:bg-white/5 relative group"
+                    className="px-2.5 py-1.5 rounded-xl text-sm font-medium transition-all duration-300 flex items-center space-x-1.5 text-white/80 hover:text-white hover:bg-white/5 relative group"
                   >
                     <motion.div className="absolute inset-0 bg-gradient-to-r from-cyber-blue/10 to-cyber-purple/10 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     <dropdown.icon className="h-4 w-4 relative z-10" />
