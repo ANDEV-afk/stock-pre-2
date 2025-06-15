@@ -132,8 +132,8 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
                 for modern investors.
               </p>
 
-              <div className="flex flex-wrap gap-2">
-                {features.map((feature, index) => (
+              <div className="flex flex-wrap gap-1.5">
+                {features.slice(0, 4).map((feature, index) => (
                   <motion.div
                     key={feature.label}
                     initial={{ opacity: 0, scale: 0.8 }}
@@ -143,9 +143,9 @@ const DashboardFooter = ({ className }: DashboardFooterProps) => {
                   >
                     <Badge
                       variant="outline"
-                      className="border-cyber-blue/30 text-cyber-blue/80 hover:border-cyber-blue/50 hover:text-cyber-blue transition-all duration-200 cursor-pointer"
+                      className="border-cyber-blue/30 text-cyber-blue/80 hover:border-cyber-blue/50 hover:text-cyber-blue transition-all duration-200 cursor-pointer text-xs px-2 py-0.5"
                     >
-                      <feature.icon className="h-3 w-3 mr-1" />
+                      <feature.icon className="h-2.5 w-2.5 mr-1" />
                       {feature.label}
                     </Badge>
                   </motion.div>
