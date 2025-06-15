@@ -17,7 +17,7 @@ import TimeIntervalSelector from "@/components/TimeIntervalSelector";
 import StockNews from "@/components/StockNews";
 import Settings from "@/components/Settings";
 import RiskAssessment from "@/components/RiskAssessment";
-import DashboardFooter from "@/components/DashboardFooter";
+
 import ActiveAlertsModal from "@/components/ActiveAlertsModal";
 import RiskAssessmentModal from "@/components/RiskAssessmentModal";
 import { Card } from "@/components/ui/card";
