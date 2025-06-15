@@ -10,6 +10,7 @@ import GlobalAnimatedBackground from "@/components/GlobalAnimatedBackground";
 import BackgroundVideoOverlay from "@/components/BackgroundVideoOverlay";
 import CommunityLinks from "@/components/CommunityLinks";
 import DemoContactModal from "@/components/DemoContactModal";
+import DashboardFooter from "@/components/DashboardFooter";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import {
