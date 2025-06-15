@@ -602,9 +602,8 @@ const Navigation = () => {
                         }}
                         className="relative z-10"
                       >
-                        <RefreshCw className="h-3 w-3 mr-1" />
+                        <RefreshCw className="h-3 w-3" />
                       </motion.div>
-                      <span className="relative z-10">Refresh</span>
                     </Button>
                   </motion.div>
 
