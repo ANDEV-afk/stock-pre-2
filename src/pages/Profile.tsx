@@ -209,6 +209,61 @@ const Profile = () => {
     }
   };
 
+  const handleProfilePhotoUpload = async (files: FileList | null) => {
+    if (!files || files.length === 0) return;
+
+    const file = files[0];
+
+    // Validate file type
+    if (!file.type.startsWith("image/")) {
+      toast({
+        title: "Invalid File Type",
+        description: "Please select an image file (JPG, PNG, etc.)",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    // Validate file size (max 5MB)
+    if (file.size > 5 * 1024 * 1024) {
+      toast({
+        title: "File Too Large",
+        description: "Please select an image smaller than 5MB",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    setIsUploadingPhoto(true);
+
+    try {
+      // Create object URL for the uploaded image
+      const imageUrl = URL.createObjectURL(file);
+
+      // Update user context with new avatar
+      updateUser({ avatar: imageUrl });
+
+      toast({
+        title: "Profile Photo Updated",
+        description: "Your profile photo has been updated successfully!",
+      });
+    } catch (error) {
+      toast({
+        title: "Upload Failed",
+        description: "Failed to update profile photo. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsUploadingPhoto(false);
+    }
+  };
+
+  const handleProfilePhotoInputChange = (
+    event: React.ChangeEvent<HTMLInputElement>,
+  ) => {
+    handleProfilePhotoUpload(event.target.files);
+  };
+
   const handleDownload = async (
     fileName: string,
     type: "pan" | "aadhar" | "other",
