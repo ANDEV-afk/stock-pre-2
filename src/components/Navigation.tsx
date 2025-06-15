@@ -476,7 +476,7 @@ const Navigation = () => {
                     <Link to={item.href}>
                       <div
                         className={cn(
-                          "px-3 py-2 rounded-xl text-xs font-medium transition-all duration-300 flex items-center space-x-1.5 relative group",
+                          "px-2 py-1.5 rounded-xl text-xs font-medium transition-all duration-300 flex items-center space-x-1 relative group",
                           isActive
                             ? "bg-cyber-blue text-white"
                             : "text-white/80 hover:text-white hover:bg-white/10",
