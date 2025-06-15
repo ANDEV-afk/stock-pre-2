@@ -518,12 +518,20 @@ const Navigation = () => {
                 {isAuthenticated ? (
                   <div className="space-y-2">
                     <div className="flex items-center space-x-3 px-3">
-                      <div className="w-10 h-10 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
-                        <span className="text-white font-semibold">
-                          {user?.firstName?.charAt(0)}
-                          {user?.lastName?.charAt(0)}
-                        </span>
-                      </div>
+                      {user?.avatar ? (
+                        <img
+                          src={user.avatar}
+                          alt={`${user.firstName} ${user.lastName}`}
+                          className="w-10 h-10 rounded-full object-cover border-2 border-cyber-blue/30"
+                        />
+                      ) : (
+                        <div className="w-10 h-10 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center">
+                          <span className="text-white font-semibold">
+                            {user?.firstName?.charAt(0) || "D"}
+                            {user?.lastName?.charAt(0) || "U"}
+                          </span>
+                        </div>
+                      )}
                       <div>
                         <p
                           className={cn(
@@ -531,7 +539,7 @@ const Navigation = () => {
                             theme === "dark" ? "text-white" : "text-gray-900",
                           )}
                         >
-                          {user?.firstName} {user?.lastName}
+                          {user?.firstName || "Demo"} {user?.lastName || "User"}
                         </p>
                         <p
                           className={cn(
@@ -541,7 +549,7 @@ const Navigation = () => {
                               : "text-gray-600",
                           )}
                         >
-                          {user?.email}
+                          {user?.email || "demo@stockvision.com"}
                         </p>
                       </div>
                     </div>
