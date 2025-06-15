@@ -315,16 +315,39 @@ const Profile = () => {
             className="text-center mb-8"
           >
             <div className="relative inline-block mb-4">
-              <div className="w-24 h-24 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center text-3xl font-bold text-white mx-auto">
-                {profileData.firstName.charAt(0)}
-                {profileData.lastName.charAt(0)}
-              </div>
+              {user?.avatar ? (
+                <img
+                  src={user.avatar}
+                  alt={`${profileData.firstName} ${profileData.lastName}`}
+                  className="w-24 h-24 rounded-full object-cover border-4 border-cyber-blue/30 mx-auto"
+                />
+              ) : (
+                <div className="w-24 h-24 bg-gradient-to-br from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center text-3xl font-bold text-white mx-auto">
+                  {profileData.firstName.charAt(0)}
+                  {profileData.lastName.charAt(0)}
+                </div>
+              )}
               <Button
                 size="sm"
-                className="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-cyber-blue hover:bg-cyber-blue/80 p-0"
+                disabled={isUploadingPhoto}
+                onClick={() => profilePhotoInputRef.current?.click()}
+                className="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-cyber-blue hover:bg-cyber-blue/80 p-0 disabled:opacity-50"
               >
-                <Camera className="h-3 w-3" />
+                {isUploadingPhoto ? (
+                  <div className="animate-spin rounded-full h-3 w-3 border-b-2 border-white"></div>
+                ) : (
+                  <Camera className="h-3 w-3" />
+                )}
               </Button>
+
+              {/* Hidden Photo Upload Input */}
+              <input
+                ref={profilePhotoInputRef}
+                type="file"
+                className="hidden"
+                accept="image/*"
+                onChange={handleProfilePhotoInputChange}
+              />
             </div>
             <h1 className="text-3xl font-bold text-white mb-2">
               {profileData.firstName} {profileData.lastName}
