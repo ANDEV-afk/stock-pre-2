@@ -135,7 +135,19 @@ const Profile = () => {
 
   const handleSave = () => {
     setProfileData(tempData);
+
+    // Update user context with new name information
+    updateUser({
+      firstName: tempData.firstName,
+      lastName: tempData.lastName,
+    });
+
     setIsEditing(false);
+
+    toast({
+      title: "Profile Updated",
+      description: "Your profile information has been saved successfully!",
+    });
   };
 
   const handleCancel = () => {
