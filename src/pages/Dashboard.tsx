@@ -1246,8 +1246,6 @@ const Dashboard = () => {
           </Tabs>
         </motion.div>
 
-        <DashboardFooter />
-
         {/* Modals */}
         <ActiveAlertsModal
           isOpen={showActiveAlertsModal}
