@@ -231,9 +231,9 @@ const NotificationsDropdown = ({
         onClick={onToggle}
         className="text-white/80 hover:text-white hover:bg-white/10 px-2 py-1 relative"
       >
-        <Bell className="h-4 w-4" />
+        <Bell className={cn("h-4 w-4", unreadCount > 0 && "animate-pulse")} />
         {unreadCount > 0 && (
-          <span className="absolute -top-1 -right-1 w-5 h-5 bg-red-500 rounded-full flex items-center justify-center">
+          <span className="absolute -top-1 -right-1 w-5 h-5 bg-cyber-red rounded-full flex items-center justify-center animate-pulse">
             <span className="text-xs text-white font-bold">
               {unreadCount > 9 ? "9+" : unreadCount}
             </span>
