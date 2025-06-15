@@ -115,6 +115,24 @@ const Profile = () => {
     }
   }, [isAuthenticated, navigate]);
 
+  // Update profile data when user context changes
+  useEffect(() => {
+    if (user) {
+      setProfileData((prev) => ({
+        ...prev,
+        firstName: user.firstName,
+        lastName: user.lastName,
+        email: user.email,
+      }));
+      setTempData((prev) => ({
+        ...prev,
+        firstName: user.firstName,
+        lastName: user.lastName,
+        email: user.email,
+      }));
+    }
+  }, [user]);
+
   const handleSave = () => {
     setProfileData(tempData);
     setIsEditing(false);
