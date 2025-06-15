@@ -174,7 +174,7 @@ const Navigation = () => {
                   <Link key={item.href} to={item.href}>
                     <div
                       className={cn(
-                        "px-2 py-1.5 rounded-lg text-xs font-medium transition-all duration-200 flex items-center space-x-1",
+                        "px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 flex items-center space-x-1.5",
                         isActive
                           ? "bg-cyber-blue text-white"
                           : "text-white/80 hover:text-white hover:bg-white/10",
