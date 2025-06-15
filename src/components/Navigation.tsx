@@ -240,7 +240,7 @@ const Navigation = () => {
           style={{ height: "1px", bottom: 0 }}
         />
 
-        <div className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-6">
+        <div className="max-w-7xl mx-auto px-1 sm:px-2 lg:px-3">
           <div className="flex items-center justify-between h-16">
             {/* Enhanced Logo */}
             <Link to="/" className="flex items-center space-x-3 group">
